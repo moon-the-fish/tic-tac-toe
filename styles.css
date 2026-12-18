@@ -1,0 +1,46 @@
+#main-container{
+    display: flex;
+    flex-flow: column;
+    border: 3px solid rgb(209, 37, 146);
+    align-items: center;
+}
+#game-container{
+    flex: auto;
+    
+    display: grid;
+    
+    grid-template-rows: max-content,1fr;
+    border: 3px solid cadetblue;
+    
+}
+#player-container{
+    
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    height: min-content;
+    margin-left: 20px;
+    border: 3px solid cadetblue;
+
+}
+
+#tiles-container{
+    padding: 20px;
+    
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap: 10px;
+    border: 3px solid rgb(244, 141, 32);
+   
+
+}
+.tile{
+    height:20vh;
+    width:20vw;
+    background-color: aqua;
+    border-radius: 3px;
+    font-size: 30px;
+    text-align: center;
+    color: black;
+}
+
